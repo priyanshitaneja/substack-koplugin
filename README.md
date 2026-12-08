@@ -1,110 +1,309 @@
-# Substack for KOReader (v2.5)
+# Substack for KOReader
 
-Read Substack on your e-reader. New posts sync to your device as proper e-books, you read through an Inbox, and finished articles clear themselves away.
+Read your Substack posts on your e-reader.
 
-## Install / update
+- New posts download as e-books (EPUB).
+- You read them from an **Inbox**.
+- Posts you save in the Substack app show up under **Saved**.
+- Finished articles clean themselves up.
 
-1. Delete any old `substack.koplugin` folder, then copy the new one into KOReader's `plugins` folder:
-   - Kindle: `/mnt/us/koreader/plugins/`
-   - Kobo: `/mnt/onboard/.adds/koreader/plugins/`
-   - PocketBook: `/applications/koreader/plugins/`
-   - Android: `koreader/plugins/`
-2. Restart KOReader.
-3. Open the top menu → 🛠 **Tools** → **More tools** → **Substack**.
+---
 
-Articles you saved with version 1 (HTML files) still show up and still open. New downloads are EPUBs.
+## Install
 
-## Getting started (2 minutes)
+1. If you have an old `substack.koplugin` folder, delete it.
+2. Copy the `substack.koplugin` folder into KOReader's `plugins` folder:
 
-1. **Account → Sign in with an email code** (or email & password), then **Import** your subscriptions and the people you follow.
-   (Or add publications by hand under **Publications → + Add publication…**)
-2. **Sync now**. New posts from the last 7 days download in the background (change this under **Settings → Download posts from**).
-3. Open **Inbox** and start reading.
-4. **Optional:** in **Settings**, turn on **Sync automatically when Wi-Fi connects** and **Auto-delete finished articles**.
+   | Device | Folder |
+   |---|---|
+   | Kindle | `/mnt/us/koreader/plugins/` |
+   | Kobo | `/mnt/onboard/.adds/koreader/plugins/` |
+   | PocketBook | `/applications/koreader/plugins/` |
+   | Android | `koreader/plugins/` |
 
-## The daily routine
+3. Restart KOReader.
+4. Open it from the top menu: 🛠 **Tools** → **More tools** → **Substack**.
 
-| | |
+---
+
+## Get started (2 minutes)
+
+1. **Sign in:** Account → **Sign in with an email code**. (See [Signing in](#signing-in) for help.)
+2. **Import:** say yes when it offers to import your subscriptions and the people you follow.
+   You can also add a publication by hand: Publications → **+ Add publication…**
+3. **Sync:** tap **Sync now**. Posts from the last 7 days download.
+4. **Read:** open **Inbox**.
+
+---
+
+## Everyday use
+
+### Inbox
+
+Your unread articles, grouped by writer.
+
+- **Tap a writer's heading** to fold or unfold it. Or use **Collapse all / Expand all**.
+- **Long-press a heading** to see only that writer.
+- **Grouped by writer** (at the top) switches to one plain list.
+- **Sort:** newest, oldest, shortest, or by publication.
+- **Short reads:** only articles you can finish in 5, 10 or 15 minutes.
+- **Mark all as finished…** clears the Inbox.
+- **Read next** opens an article you've started first, then the newest one.
+
+**Long-press an article** to:
+mark it finished or unread · re-download it · keep it (never auto-delete) · follow its publication · delete it.
+
+### Sync now
+
+- Gets new posts from everything you follow.
+- If you're signed in, it also updates your **Saved** list and its covers.
+- Tap the progress message to stop it.
+
+### When you finish an article
+
+A prompt offers: **Read next**, **Back to my book**, **Inbox**, **Keep**, **Delete article**, **Close article** or **Stay on this page**.
+
+Don't want it? Turn it off in Settings. You'll get KOReader's normal end-of-book screen.
+
+### Closing an article
+
+Closing an article takes you back to the list you opened it from (a publication, Inbox, Latest, Saved or Digests).
+
+While reading, open the Substack menu. The first item is **‹ Back to …**.
+
+---
+
+## Saved posts (from your phone)
+
+Save a post in the Substack app on your phone. Read it on your e-reader.
+
+**What you see:** a card for each post:
+- title, subtitle, author and reading time
+- a small cover on the right
+- how far you've read it on the e-reader ("Not downloaded", "Not started", "45% read", "Finished")
+
+**How it updates:**
+- The list is kept on your device, so it opens **without internet**.
+- It updates when you tap **Sync now**, or **☰ → Sync saved posts** (Saved only).
+- Each sync gets your **latest 30 saves** and their covers.
+- Older saves **stay on the list**. They don't disappear.
+
+**Removing a post:** long-press it → **Remove from Saved list**.
+- This only removes it from this list.
+- It does **not** unsave it on Substack.
+- If you downloaded it, the article and your highlights stay.
+
+**Other options:**
+- Tap a card to open it. It downloads the first time.
+- ☰ → **Save all in this list for offline…** downloads every post in the list.
+
+*Saved posts use an unofficial Substack feature, so it may break if Substack changes it.*
+
+---
+
+## More features
+
+### Publications
+
+- Tap a publication to see its posts. This works offline. Tap **Refresh** to update.
+- **Long-press a publication** to:
+  - **Mute** it: its posts stay out of your Inbox, Latest and syncs. You can still browse it here.
+  - turn auto-download on or off
+  - see what it recommends
+  - unfollow it
+
+### People you follow
+
+On Substack, *subscribing* to a publication and *following* a person are different things.
+
+- **Import my subscriptions & the people I follow** brings in both.
+- If a person has their own publication, it's added with their Substack username.
+- People without a publication are listed under Publications → **People you follow**. Their posts arrive with each sync.
+- Notes aren't articles, so they're skipped.
+
+### Latest from all publications
+
+One list of the newest posts from everything you follow.
+
+### Discover
+
+- **Search publications.** You need to be signed in. Substack only allows search for signed-in users.
+- **Recommended for you:** publications recommended by the ones you follow. The most recommended come first.
+- In any list: **tap** to preview, **long-press** to follow.
+
+### Library
+
+- **Archive** (finished articles), **Kept & highlighted**, **All saved articles**.
+- **Digests:** bundle unread articles into one magazine-style e-book with a table of contents. Afterwards it offers to move them to the Archive.
+  - Make one any time: **Make a digest**.
+  - Or turn on **Settings → Weekly digest** to get one every Monday.
+- **Export highlights (Markdown):** all your highlights and notes in one file. Each one has the article title, author, publication and link. Works with Notion, Obsidian and similar apps.
+- **Back up publications & settings:** saves your publication list and settings. It never saves your sign-in. The `.opml` file also works in other feed readers.
+- **Restore from backup or OPML…:** restores a backup, or an OPML file from another reader.
+- **Storage:** shows space used. Offers **Delete finished articles now**.
+
+### My reading (stats)
+
+A page about your reading:
+- articles and reading time, this week and in total
+- streaks
+- the publications and writers you read most
+- the days and times you read
+- the article length you prefer
+- a few simple observations
+
+It opens like an article. It's never added to your bookshelf or history.
+
+### While reading an article
+
+The Substack menu also has:
+- **Next unread article**
+- **Follow** (if you don't follow that publication yet)
+
+### Gestures
+
+Put Substack actions on a tap or swipe:
+
+⚙ → Taps and gestures → Gesture manager → pick a gesture → General → **Substack: …**
+
+Available actions:
+- sync now
+- inbox
+- next unread article
+- latest posts
+- saved posts
+- close article (back to list)
+
+Tip: a corner tap or a two-finger swipe down works well for "close article".
+
+### Bookshelf home screen
+
+If you use the Bookshelf plugin, closing an article shows Bookshelf with your list on top. So Back from the list lands on Bookshelf, not the file browser.
+
+Turn this off: Settings → **Return to Bookshelf after closing an article**.
+
+---
+
+## Settings
+
+| Setting | Options |
 |---|---|
-| **Inbox** | Grouped by writer: a heading with the publication's name and the writer's Substack username, plus how many are new, with that writer's articles listed underneath. Tap a heading to fold it (▸) or open it again (▾), or use **Collapse all / Expand all**. Long-press a heading to see only that writer. Tap **Grouped by writer** at the top to switch to one list. Also at the top: **Sort** (newest, oldest, shortest, by publication), **Short reads** (only articles you can finish in 5/10/15 minutes), **Sync now** and **Mark all as finished…**. **Read next** goes in-progress first, then newest. |
-| **Sync now** | Fetches new posts from every publication you follow and, when signed in, refreshes your Saved list and its covers. Tap the progress message to stop. |
-| **When you finish an article** | A prompt offers **Read next**, **Back to my book**, **Inbox**, **Keep**, **Delete article**, **Close article** or **Stay on this page**. Turn it off in Settings to get KOReader's usual end-of-book screen. |
-| **Long-press an Inbox article** | Mark finished/unread · Re-download · Keep (never auto-delete) · Follow its publication · Delete |
-| **My reading (stats)** | A dashboard of your reading: articles and time this week and in total, streaks, the publications and writers you read most, which days and times you read, and what article length you prefer, plus a few plain-language observations. It opens like an article and is never added to your bookshelf or history. |
+| **Download posts from** | last 12 hours, 1, 3, **7** (default), 14, 30 or 90 days, any date, or a custom number of days. Older posts aren't downloaded, which saves space. |
+| **Sync automatically when Wi-Fi connects** | Off by default. At most once every 3 hours. |
+| **Turn Wi-Fi off after syncing** | Only if the sync turned Wi-Fi on. |
+| **Weekly digest** | A digest every Monday. |
+| **New articles per sync** (all publications) | 10, **20**, 40, 80 |
+| **New posts per publication per sync** | 1, **3**, 5, 10 |
+| **Images** | **standard**, large, small or none. Smaller images open faster. Re-download an article to apply a change. |
+| **Weekly reading goal** | 3, **5**, 7, 10 or 15 articles. Shown at the top of My reading. |
+| **Short reads** | up to **5**, 10 or 15 minutes |
+| **Comments** | **off**, top 10 or top 25. Added as a separate chapter. |
+| **Podcast episodes** | **skipped**, or show notes only. KOReader can't play audio. |
+| **Offer the next unread article when I finish one** | The end-of-article prompt. On by default. |
+| **Return to Bookshelf after closing an article** | For the Bookshelf plugin. On by default. |
+| **Keep articles out of "current read" and history** | Your book stays as your current read, and articles stay out of KOReader's history. On by default. |
+| **Auto-delete finished articles** | after 7, **30** (default) or 90 days, or never. |
+| **Download folder** | Where articles are saved. |
+| **Reset settings to defaults** | Keeps your publications, sign-in and articles. |
 
-## Everything else
-
-- **Publications vs. people you follow**: on Substack these are two separate things. *Subscribing* puts a publication in your inbox; *following* a person is a profile follow (their Notes and posts in the Substack app). **Import my subscriptions & the people I follow** brings in both: each person's own publication is added (labelled with their Substack username), and people without a publication of their own go under **Publications → People you follow**, where their posts are picked up from their profile on every sync. Notes aren't articles, so they're skipped.
-- **Publications**: tap one to see its posts. This works offline from the last sync, with **Refresh** to update. Long-press a publication to **mute** it (its posts stay out of your Inbox, Latest and syncs, but you can still browse it here), turn auto-download on/off, see what it recommends, or unfollow.
-- **Latest from all publications**: one combined list across everything you follow.
-- **Saved on Substack (from your phone)**: posts you bookmarked in the Substack app, shown as cards with the cover, title, subtitle, author, reading time and how far you've read on the e-reader. The list is kept on the device and opens offline. **Sync now**, or **☰ → Sync saved posts** for Saved only, fetches your latest 30 saves and their covers; older saves stay on the list until you long-press → **Remove from Saved list** (this doesn't unsave it on Substack, and the downloaded article and its highlights stay). *Experimental: it uses an unofficial Substack feature.*
-- **Discover**
-  - **Search publications**: requires signing in, because Substack only allows search for signed-in users.
-  - **Recommended for you**: publications the ones you follow recommend, ranked by how many recommend them.
-  - In any list: tap to preview, long-press to follow.
-- **Library**
-  - **Archive** (finished), **Kept & highlighted**, **All saved articles**.
-  - **Digests** and **Make a digest**: bundles unread articles into one magazine-style EPUB with a table of contents. Afterwards it offers to move those articles to the Archive. Turn on **Settings → Weekly digest** to get one automatically every Monday.
-  - **Export highlights (Markdown)**: every highlight and note from your Substack articles in one file, each with the article title, author, publication and link. Ready for Notion, Obsidian or anywhere that reads Markdown.
-  - **Back up publications & settings** / **Restore from backup or OPML…**: saves your publication list and settings (never your sign-in). The `.opml` file also works in other feed readers, and you can restore from an OPML exported by another reader.
-  - **Storage**: shows space used, and offers **Delete finished articles now**.
-- **Settings**: **download posts from** the last 12 hours / 1, 3, 7 (default), 14, 30 or 90 days / any date / a custom number of days (older posts are never downloaded automatically, which saves space) · auto-sync on Wi-Fi · turn Wi-Fi off after syncing · weekly digest · new articles per sync across all publications (10/20/40/80) · new posts per publication per sync (1/3/5/10) · short-read length · images (standard/large/small/none; standard opens fastest without looking blurry) · comments (off by default/top 10/top 25; articles without comments get no Comments chapter) · podcast episodes (skipped by default, or show notes only, since KOReader can't play audio) · the "next unread" prompt · auto-delete finished articles (after 30 days by default; 7/30/90/never) · download folder · **Reset settings to defaults**.
-- **Gestures**: ⚙ → Taps and gestures → Gesture manager → pick a gesture → General → **Substack: sync now / inbox / next unread article / latest posts / saved posts / close article (back to list)**.
-- **Closing an article** takes you back to the list you opened it from (a publication's posts, Inbox, Latest, Saved, Digests). While reading, the Substack menu's first item is **‹ Back to <list>**; you can also put it on a gesture (a corner tap or a two-finger swipe down works well).
-- **Bookshelf users**: if the Bookshelf home screen plugin is installed, closing an article shows Bookshelf with your list on top, so Back from the list lands on Bookshelf instead of the file browser. Toggle under Settings → Return to Bookshelf after closing an article.
-- **While reading an article**, the Substack menu also offers **Next unread article** and **Follow** (if you don't follow that publication yet).
-
-## Following lots of publications
-
-The plugin is built to stay pleasant with dozens of publications:
-
-- **Each sync downloads at most 20 new articles** (adjustable), choosing the newest across everything you follow, so the Inbox never floods. Anything left out is still in **Publications**, and the sync summary tells you how many.
-- **Finished articles clear themselves after 30 days.** Kept and highlighted ones are never deleted.
-- **Downloads stop when the device is nearly full** (under 150 MB free), with a message saying what to clear.
-- If Substack says it's getting too many requests, the plugin **waits and retries** instead of failing.
-- If Wi-Fi was off when a sync started, it's **switched off again afterwards**.
-- Menus stay quick with hundreds of saved articles, and the offline post lists are kept small (40 posts per publication).
-
-## What the e-books look like
-
-- One EPUB per article: publication name, title, subtitle, author, date and reading time at the top.
-- Images are converted to e-ink-friendly JPEGs. Tiny decorative images are skipped.
-- The post's cover image becomes the book cover, which shows up in KOReader's cover view.
-- Footnotes open as pop-ups when tapped. Embedded videos and tweets become links.
-- Optional comments are added as a separate chapter.
-- Articles are tagged with the publication as the series, so KOReader's highlight export produces properly attributed notes (title, author, publication, link).
-- Files are saved in `koreader/substack/<publication>/`, outside your home folder, so they don't show up among your books in the file browser or home-screen/shelf plugins. Digests go in `koreader/substack/Digests/`, exports and backups in `koreader/substack/Exports/` (copy them off over USB), and the stats page in `koreader/substack/Reports/`. Articles saved by an earlier version in `<home folder>/Substack` are moved there automatically.
-
-Articles you keep **or highlight** are never auto-deleted.
+---
 
 ## Signing in
 
-**Easiest: Account → Sign in with an email code.** Substack only sends codes to a real web browser, so: on your phone, open substack.com/sign-in in the browser (not the Substack app), enter your email and ask for a code, but don't type it there. On the e-reader, enter your email, tap **Next**, and type the code. No password needed.
+### Option 1: Email code (easiest)
 
-**Sign in with a cookie file (most reliable):** the plugin comes with a `substack_cookie.txt` file in its folder. Open it on a computer: the steps are written inside it. In short, copy your `connect.sid` value (older accounts: `substack.sid`) from your browser (Developer Tools → Application → Cookies → substack.com), paste it over the placeholder line, save the file as plain text, and copy it back into the `substack.koplugin` folder. Then choose **Account → Load session cookie from file**. The plugin checks the value with Substack, and offers to delete the file afterwards. You can also put the file at the top level of the device or in your KOReader home folder.
+Substack only sends codes to a real web browser. So:
 
-**Paste instead:** **Account → Paste session cookie (advanced)** takes the same value typed or pasted in.
+1. On your **phone**, open **substack.com/sign-in** in the browser (not the Substack app).
+2. Enter your email and ask for a code. **Don't type the code there.**
+3. On the **e-reader**: Account → **Sign in with an email code**. Enter your email, tap **Next**, then type the code.
 
-**Check sign-in** (in Account) tells you whether Substack still accepts your session. If your sign-in expires, the next sync tells you.
+No password needed.
 
-The cookie route also works if Substack asks for a captcha when you sign in. Your password is never stored on the device, only the session. Treat the session like a password.
+### Option 2: Cookie file (most reliable)
 
-Substack renamed its session cookie from `substack.sid` to `connect.sid`. Version 2.5 handles both (2.4 only knew the old name, which is why code sign-in could fail with "Substack didn't accept your session"). The plugin now also tests the session before saying you're signed in.
+Use this if the code doesn't work, or Substack asks for a captcha.
 
-## Known limitations
+1. Open `substack_cookie.txt` (in the plugin folder) on a computer. The steps are written inside it.
+2. In short: copy your `connect.sid` value from your browser
+   (Developer Tools → Application → Cookies → substack.com).
+   Some accounts have `substack.sid` instead.
+3. Paste it over the placeholder line. Save the file as plain text.
+4. Copy the file back into the `substack.koplugin` folder.
+   (The top level of the device, or your KOReader home folder, also works.)
+5. On the e-reader: Account → **Load session cookie from file**.
 
-- It uses Substack's unofficial website endpoints, so it can break if Substack changes them.
-- Email-code sign-in: Substack usually won't send the code when the Kindle asks for it. Request the code from a phone or computer browser, then type it into the Kindle (the plugin walks you through this).
-- Paid posts need you to be signed in with an account that has access.
-- Tested on a jailbroken Kindle Paperwhite only. Other devices that run KOReader should work but haven't been tested.
-- If the Kindle goes to sleep while an article is open, that's the device's own sleep timer, not the plugin.
+The plugin checks the value with Substack, then offers to delete the file.
+
+### Option 3: Paste
+
+Account → **Paste session cookie (advanced)**. Type or paste the same value.
+
+### Good to know
+
+- **Check sign-in** (in Account) tells you if Substack still accepts your session.
+- If your sign-in expires, the next sync tells you.
+- Your password is never stored. Only the session is.
+- **Treat the session value like a password.** Never share it.
+
+---
+
+## How it handles lots of publications
+
+- **Each sync downloads at most 20 new articles** (you can change this). It picks the newest across everything you follow. The rest stay under Publications, and the sync tells you how many.
+- **Finished articles are deleted after 30 days.** Kept and highlighted ones never are.
+- **Downloads stop when the device is almost full** (under 150 MB free). A message tells you what to clear.
+- **Too many requests?** If Substack says so, the plugin waits and tries again.
+- **Wi-Fi:** if Wi-Fi was off when a sync started, it's turned off again afterwards.
+- **Speed:** menus stay quick with hundreds of articles. Offline lists keep 40 posts per publication.
+
+---
+
+## What the e-books look like
+
+- One EPUB per article.
+- The top shows the publication, title, subtitle, author, date and reading time.
+- Images become e-ink-friendly JPEGs. Tiny decorative images are skipped.
+- The post's cover image becomes the book cover.
+- Footnotes open as pop-ups. Videos and tweets become links.
+- Comments (if turned on) are a separate chapter.
+- The publication is set as the series, so KOReader's highlight export gives properly labelled notes.
+
+### Where files are saved
+
+| What | Folder |
+|---|---|
+| Articles | `koreader/substack/<publication>/` |
+| Digests | `koreader/substack/Digests/` |
+| Exports and backups | `koreader/substack/Exports/` (copy them off over USB) |
+| Stats page | `koreader/substack/Reports/` |
+
+These folders sit outside your home folder, so articles don't mix with your books.
+
+---
+
+## Known limits
+
+- It uses Substack's **unofficial** website features. It can break if Substack changes them.
+- Email codes: Substack usually won't send a code when the e-reader asks. Ask for it from a phone or computer browser instead (see [Signing in](#signing-in)).
+- **Paid posts** need an account that has access to them.
+- Tested on a jailbroken Kindle Paperwhite only. Other KOReader devices should work, but haven't been tested.
+- If the Kindle sleeps while an article is open, that's the Kindle's own sleep timer, not the plugin.
+
+---
 
 ## Reset or uninstall
 
-- **Reset:** with KOReader closed, delete `substack.lua`, `substack_library.lua`, `substack_cache.lua` **and their `.old` backups** from KOReader's `settings/` folder. KOReader quietly restores settings from the `.old` copies otherwise.
-- **Downloaded articles** are in `koreader/substack/`. Delete that folder to remove them.
-- **Uninstall:** do both of the above, then delete `plugins/substack.koplugin`.
+**Reset:** close KOReader. In KOReader's `settings/` folder, delete:
+- `substack.lua`, `substack_library.lua`, `substack_cache.lua`
+- **and** their `.old` copies (otherwise KOReader quietly restores them)
 
-## Notes
+**Remove downloaded articles:** delete the `koreader/substack/` folder.
 
-- Settings live in KOReader's `settings/` folder: `substack.lua`, `substack_library.lua`, `substack_cache.lua`.
+**Uninstall:** do both of the above, then delete `plugins/substack.koplugin`.
+
+---
+
+## Where settings are stored
+
+KOReader's `settings/` folder: `substack.lua`, `substack_library.lua`, `substack_cache.lua`.
